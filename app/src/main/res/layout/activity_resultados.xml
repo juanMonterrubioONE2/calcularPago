@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Vista.Resultados">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/txvNombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nombre: "
+            android:textSize="22sp"
+            android:layout_marginBottom="15dp"
+            android:textStyle="italic"/>
+
+        <TextView
+            android:id="@+id/txvCarrera"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Carrera: "
+            android:textSize="22sp"
+            android:layout_marginBottom="15dp"
+            android:textStyle="italic"/>
+
+        <TextView
+            android:id="@+id/txvPromedio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Promedio: "
+            android:textSize="22sp"
+            android:layout_marginBottom="15dp"
+            android:textStyle="italic"/>
+
+        <TextView
+            android:id="@+id/txvMontoPago"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Monto a pagar: "
+            android:textSize="22sp"
+            android:textStyle="italic"
+            android:layout_marginBottom="15dp" />
+
+        <TextView
+            android:id="@+id/txvMontoFinal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Monto final: "
+            android:textSize="22sp"
+            android:textStyle="italic"
+            android:textColor="#2E7D32" />
+
+    </LinearLayout>
+
+</ScrollView>
